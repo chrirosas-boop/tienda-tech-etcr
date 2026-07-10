@@ -2,12 +2,21 @@ apiVersion: eksctl.io/v1alpha5
 kind: ClusterConfig
 
 metadata:
-  name: etclustxxx
+  name: etclustcr
   region: us-east-1
-  version: "1.29"
+  version: "1.30"
 
 iam:
-  serviceRoleARN: arn:aws:iam::<TU_ACCOUNT_ID>:role/LabRole
+  serviceRoleARN: arn:aws:iam::097685786443:role/LabRole
+vpc:
+  id: 0f5e0789c6f1188d1
+  subnets:
+    private:
+      AZ_A_AQUI:
+        id: 09f026cf16b9ba77b
+      AZ_B_AQUI:
+        id: 09f026cf16b9ba77b
+
 
 managedNodeGroups:
   - name: nodegroup-etclustxxx
@@ -16,4 +25,4 @@ managedNodeGroups:
     minSize: 2
     maxSize: 5
     iam:
-      instanceRoleARN: arn:aws:iam::<TU_ACCOUNT_ID>:role/LabRole
+      instanceRoleARN: arn:aws:iam::097685786443:role/LabRole
