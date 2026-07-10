@@ -19,7 +19,7 @@ vpc:
 
 
 managedNodeGroups:
-  - name: nodegroup-etclustxxx
+  - name: nodegroup-etclustcr
     instanceType: t3.medium
     desiredCapacity: 3
     minSize: 2
